@@ -1,3 +1,8 @@
+## Branch guide
+
+---
+
+---
 
 ## Commits guide
 
