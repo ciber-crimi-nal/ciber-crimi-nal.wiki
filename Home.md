@@ -2,10 +2,10 @@
 
 ## Documentation [EN]
 
-- [Branch guide](en/BRANCH_GUIDE.md)
-- [Commits guide](en/COMMIT_GUIDE.md)
+- [Branch guide](/English-Doc#branch-guide)
+- [Commits guide](/English-Doc#commits-guide)
 
 ## Documentación [ES]
 
-- [Guía ramas](es/GUIA_RAMAS.md)
-- [Guía commits](es/GUIA_COMMITS.md)
+- [Guía ramas](Spanish-Doc#branch-guide)
+- [Guía commits](Spanish-Doc#branch-guide)
