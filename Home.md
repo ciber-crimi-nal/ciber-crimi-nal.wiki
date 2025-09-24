@@ -9,5 +9,5 @@
 
 - [Guía ramas](Spanish-Doc#guía-de-ramas)
 - [Guía commits](Spanish-Doc#guía-de-commits)
-- [SetUp](Spanish-Doc#setup-feature/dni-censorship)
+- [SetUp](Spanish-Doc#setup-featuredni-censorship)
 
