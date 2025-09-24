@@ -2,8 +2,8 @@
 
 ## Documentation [EN]
 
-- [Branch guide](/English-Doc#branch-guide)
-- [Commits guide](/English-Doc#commits-guide)
+- [Branch guide](English-Doc#branch-guide)
+- [Commits guide](English-Doc#commits-guide)
 
 ## Documentación [ES]
 
