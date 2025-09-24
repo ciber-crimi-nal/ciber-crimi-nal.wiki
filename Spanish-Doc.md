@@ -74,3 +74,55 @@ production/security-patch
 - Mantén las descripciones cortas y claras
 - Usa el modo imperativo (por ejemplo: "añadir", "corregir", "actualizar")
 - Agrupa los cambios relacionados bajo la misma rama
+
+---
+
+---
+
+## SetUp `feature/dni-censorship`
+
+### 1. Clonar el repositorio y cambiar de rama
+
+```sh
+git clone https://github.com/ciber-crimi-nal/ciber-crimi-nal.git
+cd ciber-crimi-nal
+git checkout feature/dni-censorship
+```
+
+### 2. Crear y activar el entorno virtual
+
+```sh
+python3 -m venv env
+source env/bin/activate # En entornos Unix con bash
+```
+
+### 3. Instalar dependencias
+
+```sh
+pip install -r requirements.txt
+```
+
+### 4. Estructura de carpetas
+
+- `images/`: Imágenes de entrada (ejemplo: `sintetico.png`, `real.jpeg`) # es necesario crearla o modificar main.py
+- `output/`: Imágenes censuradas y PDFs generados
+- `templates/`: Plantillas para la homografía
+- `scripts/`: Código principal de censura y utilidades (utils,dni_detector, dni and model_prov.pt)
+
+### 5. Ejecutar el pipeline de censura
+
+El archivo principal es main.py. Para censurar una imagen y generar el PDF:
+
+```sh
+python main.py
+```
+
+Esto tomará las imágenes definidas en el script y generará las versiones censuradas en la carpeta `output/`.
+
+### 6. Personalizar imágenes de entrada
+
+Edita la variable `ruta` en main.py para procesar otras imágenes:
+
+```python
+ruta = ["images/sintetico.png", "images/sintetico_rever.png"]
+```
