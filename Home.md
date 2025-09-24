@@ -7,5 +7,5 @@
 
 ## Documentación [ES]
 
-- [Guía ramas](Spanish-Doc#branch-guide)
-- [Guía commits](Spanish-Doc#branch-guide)
+- [Guía ramas](Spanish-Doc#guía-de-ramas)
+- [Guía commits](Spanish-Doc#guía-de-commits)
